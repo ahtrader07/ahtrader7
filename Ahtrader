@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reloaded By TMS</title>
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:#f5f7fb;
+      color:#111;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+    }
+    .box{
+      background:#ffffff;
+      max-width:420px;
+      width:100%;
+      padding:30px 25px;
+      border-radius:14px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.1);
+      text-align:center;
+    }
+    h1{
+      color:#0aa3a3;
+      margin-bottom:10px;
+    }
+    p{
+      line-height:1.6;
+      margin:12px 0;
+    }
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:14px 40px;
+      background:#0aa3a3;
+      color:#fff;
+      font-size:18px;
+      border-radius:40px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+    .btn:hover{ background:#088989; }
+    .privacy{
+      margin-top:25px;
+      font-size:13px;
+      color:#555;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Reloaded By TMS</h1>
+    <p>
+      আপনি যদি <b>Quotex</b> এ ট্রেড করে লাভে থাকতে চান,
+      তাহলে আমাদের এই <b>Reloaded By TMS</b> গ্রুপে জয়েন হতে পারেন।
+    </p>
+    <p>
+      প্রফেশনালি ট্রেড শিখতে চাইলে এখনই জয়েন করুন।
+      <b>এটা সম্পূর্ণ ফ্রি!</b>
+    </p><a class="btn" href="https://t.me/+B8mrflxCgGliYzk1" target="_blank">
+  JOIN NOW
+</a>
+
+<div class="privacy">
+  <p><b>Privacy Policy</b></p>
+  <p>
+    এই ওয়েবসাইট কোনো ব্যক্তিগত তথ্য সংগ্রহ করে না।
+    এটি শুধুমাত্র আপনাকে আমাদের অফিসিয়াল Telegram চ্যানেলে
+    রিডাইরেক্ট করার জন্য তৈরি।
+  </p>
+</div>
+
+  </div>
+</body>
+</html>
